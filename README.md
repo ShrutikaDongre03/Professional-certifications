@@ -24,8 +24,8 @@ I am actively seeking entry-level opportunities in Data Analytics, MIS Analysis,
 
 ## Connect With Me
 
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **GitHub:** [Add your GitHub profile URL]
+- **LinkedIn:** [www.linkedin.com/in/shrutika-dongre-14a3a3361]
+- **GitHub:** [https://github.com/ShrutikaDongre03]
 
 ---
 
